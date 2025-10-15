@@ -1,0 +1,14 @@
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\bin\Debug\net9.0\EstacionamentoApp.exe
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\bin\Debug\net9.0\EstacionamentoApp.deps.json
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\bin\Debug\net9.0\EstacionamentoApp.runtimeconfig.json
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\bin\Debug\net9.0\EstacionamentoApp.dll
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\bin\Debug\net9.0\EstacionamentoApp.pdb
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.AssemblyInfoInputs.cache
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.AssemblyInfo.cs
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.csproj.CoreCompileInputs.cache
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.dll
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\refint\EstacionamentoApp.dll
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.pdb
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\EstacionamentoApp.genruntimeconfig.cache
+C:\Users\eliel\OneDrive\Área de Trabalho\desafio_estacionamento\EstacionamentoApp\obj\Debug\net9.0\ref\EstacionamentoApp.dll
